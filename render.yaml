@@ -2,7 +2,7 @@ services:
   - type: web
     name: pauveel-portfolio
     runtime: node
-    buildCommand: npm ci && npm run build
+    buildCommand: npm ci && npm run build -- --webpack
     startCommand: npm start
     envVars:
       - key: NODE_ENV
