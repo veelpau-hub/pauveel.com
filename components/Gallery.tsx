@@ -67,7 +67,7 @@ export default function Gallery({ images, title }: { images: string[]; title: st
           <button
             onClick={close}
             style={{ position: "fixed", top: 24, right: 24, background: "none", border: "none", color: "#fff", fontSize: 28, cursor: "pointer", lineHeight: 1, opacity: .7, padding: 8 }}
-            aria-label="Close"
+            aria-label="Cerrar"
           >
             ✕
           </button>
@@ -77,7 +77,7 @@ export default function Gallery({ images, title }: { images: string[]; title: st
             <button
               onClick={(e) => { e.stopPropagation(); prev(); }}
               style={{ position: "fixed", left: 20, top: "50%", transform: "translateY(-50%)", background: "rgba(255,255,255,.08)", border: "1px solid rgba(255,255,255,.12)", color: "#fff", fontSize: 20, cursor: "pointer", borderRadius: 999, width: 44, height: 44, display: "flex", alignItems: "center", justifyContent: "center" }}
-              aria-label="Previous"
+              aria-label="Anterior"
             >
               ←
             </button>
@@ -88,14 +88,14 @@ export default function Gallery({ images, title }: { images: string[]; title: st
             <button
               onClick={(e) => { e.stopPropagation(); next(); }}
               style={{ position: "fixed", right: 20, top: "50%", transform: "translateY(-50%)", background: "rgba(255,255,255,.08)", border: "1px solid rgba(255,255,255,.12)", color: "#fff", fontSize: 20, cursor: "pointer", borderRadius: 999, width: 44, height: 44, display: "flex", alignItems: "center", justifyContent: "center" }}
-              aria-label="Next"
+              aria-label="Siguiente"
             >
               →
             </button>
           )}
 
           {/* Counter */}
-          <div style={{ position: "fixed", bottom: 24, left: "50%", transform: "translateX(-50%)", fontFamily: "var(--ff-mono)", fontSize: 11, letterSpacing: ".1em", color: "rgba(255,255,255,.4)", textTransform: "uppercase" }}>
+          <div style={{ position: "fixed", bottom: 24, left: "50%", transform: "translateX(-50%)", fontFamily: "var(--ff-inter)", fontSize: 11, letterSpacing: "-.06em", color: "rgba(255,255,255,.4)", textTransform: "uppercase" }}>
             {active + 1} / {images.length}
           </div>
         </div>

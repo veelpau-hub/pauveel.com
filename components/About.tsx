@@ -1,49 +1,36 @@
 const SKILLS = [
-  ["01", "UX/UI Design",       "Figma · Wireframing · Prototyping · User Research"],
-  ["02", "Front-end Dev",      "HTML · CSS · JS · React · D3.js"],
-  ["03", "Data & Geo",         "Mapbox GL JS · Python · Flask · Data Viz · APIs"],
-  ["04", "Brand & Motion",     "Adobe Suite · Illustrator · After Effects · Motion"],
-  ["05", "Product & Platform", "App Store · Google Play · Reskyt · Docker · Node.js"],
-  ["06", "Languages",          "Catalan (Native) · Spanish (Native) · English (C1)"],
+  ["01", "Estrategia", "Investigación · Posicionamiento · Dirección"],
+  ["02", "Identidad", "Logotipo · Tipografía · Sistema visual"],
+  ["03", "Nombre de marca", "Búsqueda · Criterios · Relato"],
+  ["04", "Dirección de arte", "Fotografía · Editorial · Movimiento"],
+  ["05", "Diseño web", "Estructura · Diseño · Desarrollo"],
+  ["06", "Aplicaciones", "Impresión · Packaging · Piezas de marca"],
 ] as const;
 
 export default function About() {
   return (
     <section className="sec" id="about">
-      <div className="sec-head">
-        <span className="num">03 / About</span>
-        <h2 className="name">About.</h2>
-        <span className="meta">
-          Designer, developer,
-          <br />
-          occasional cartographer.
-        </span>
-      </div>
-
       <div className="about-grid">
         <p className="about-quote">
-          I design the interface and <span className="it acc">write the code</span>{" "}
-          that makes it ship.
+          Creamos <span className="it acc">marcas con personalidad</span> y
+          una estrategia que les da recorrido.
         </p>
 
         <div className="about-col">
           <p>
-            <strong>Pau Vidal</strong> is a UX/UI designer and front-end
-            developer based in Lleida, Cataluña. Trained in graphic design at
-            the UOC, currently completing an MBA — sharpened by years of
-            shipping mobile apps and technical interfaces.
+            <strong>Anvie</strong> es un estudio independiente de diseño de marca en
+            Lleida. Trabajamos con personas emprendedoras y negocios que están
+            empezando o necesitan dar un nuevo impulso a su marca.
           </p>
           <p>
-            At <strong>Reskyt</strong> he designs and builds mobile apps for
-            ecommerce brands — from wireframe to App Store. At{" "}
-            <strong>Anvie Studio</strong> he defines brand identity for early-stage
-            companies. Previously at <strong>VMLY&amp;R</strong>, creating digital
-            campaigns for Danone, Naturgy and Miravia.
+            Antes de diseñar, escucho y pongo orden: qué hace especial al
+            proyecto, a quién quiere llegar y qué necesita comunicar. De ahí
+            nace una identidad coherente, pensada para usarse de verdad.
           </p>
           <p>
-            Side projects explore the edges: real-time maritime dashboards,
-            IoT sensor networks, GPS running trackers. The through-line is
-            always the same — design and code as one thing, not two.
+            Desde la estrategia y la creación del nombre hasta la identidad visual y la web,
+            acompañamos cada proyecto de principio a fin, con atención al detalle
+            y decisiones que tienen un porqué.
           </p>
         </div>
 

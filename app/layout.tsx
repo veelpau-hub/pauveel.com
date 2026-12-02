@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import {
   Bricolage_Grotesque,
   Instrument_Serif,
-  JetBrains_Mono,
   Geist,
+  Inter,
 } from "next/font/google";
+import Header from "@/components/Header";
 import "./globals.css";
 
 const bricolage = Bricolage_Grotesque({
@@ -20,28 +21,28 @@ const instrumentSerif = Instrument_Serif({
   style: ["normal", "italic"],
 });
 
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--ff-mono",
-  weight: ["400", "500"],
-});
-
 const geist = Geist({
   subsets: ["latin"],
   variable: "--ff-sans",
   weight: ["300", "400", "500", "600"],
 });
 
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--ff-inter",
+  axes: ["opsz"],
+});
+
 export const metadata: Metadata = {
-  title: "Pau Vidal — UX/UI Designer & Front-end Developer",
+  title: "Anvie Studio — Diseño e identidad de marca",
   description:
-    "UX/UI Designer with a background in graphic design, front-end development and data visualisation. Based in Lleida. Specialised in mobile apps, technical interfaces and geospatial projects.",
+    "Estudio independiente de diseño de marca en Lleida. Estrategia, creación de nombres, identidad visual y diseño web para marcas de toda España.",
   openGraph: {
-    title: "Pau Vidal — UX/UI Designer & Front-end Developer",
+    title: "Anvie Studio — Diseño e identidad de marca",
     description:
-      "UX/UI Designer with a background in graphic design, front-end development and data visualisation. Based in Lleida.",
-    siteName: "Pau Vidal",
-    locale: "en_US",
+      "Un estudio de diseño de marca para proyectos con ganas de crecer. Desde Lleida, trabajamos con marcas de toda España.",
+    siteName: "Anvie Studio",
+    locale: "es_ES",
     type: "website",
   },
 };
@@ -51,11 +52,14 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html
-      lang="en"
+      lang="es"
       data-theme="dark"
-      className={`${bricolage.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable} ${geist.variable}`}
+      className={`${bricolage.variable} ${instrumentSerif.variable} ${geist.variable} ${inter.variable}`}
     >
-      <body>{children}</body>
+      <body>
+        <Header />
+        {children}
+      </body>
     </html>
   );
 }

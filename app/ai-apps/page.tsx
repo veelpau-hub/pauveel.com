@@ -1,53 +1,52 @@
 import type { Metadata } from "next";
-import TopBar from "@/components/TopBar";
 import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "AI Apps — Pau Vidal",
+  title: "Experimentos digitales — Anvie Studio",
   description:
-    "Apps and tools built with AI assistance — prototypes, experiments and shipped products by Pau Vidal.",
+    "Herramientas y proyectos digitales creados con inteligencia artificial como parte del proceso.",
 };
 
 const APPS = [
   {
     n: "01",
-    title: "pauveel.com",
-    tags: "Portfolio · Next.js · Claude Code",
+    title: "Anvie Studio",
+    tags: "Web · Next.js · Desarrollo",
     year: "2026",
     status: "live" as const,
     href: "/",
-    desc: "This portfolio. Designed in Figma, coded from scratch in Next.js with Claude as the primary coding partner. No templates, no page builders — every component hand-built.",
+    desc: "La web de Anvie Studio: un espacio digital para conocer el estudio, sus servicios y los proyectos que ha desarrollado.",
     image: undefined as string | undefined,
   },
   {
     n: "02",
     title: "Gyreo",
-    tags: "Dashboard · Flask · D3.js · Mapbox",
+    tags: "Panel de datos · Flask · D3.js · Mapbox",
     year: "2026",
     status: "live" as const,
     href: "https://gyreo.es/",
-    desc: "Maritime intelligence dashboard built with Claude from the ground up. Flask backend, 7 hand-drawn D3.js weather panels, Mapbox GL JS, AIS WebSocket stream, Sentinel-1 SAR imagery pipeline with NumPy and Pillow, and a Telegram alert bot for anomalous vessel behaviour — all in a single Python process.",
+    desc: "Panel de información marítima con posiciones AIS, meteorología, mareas e imágenes satelitales, reunidas en una sola interfaz.",
     image: "/images/ai-apps/gyreo/cover.jpg",
   },
   {
     n: "03",
     title: "VeelRun",
-    tags: "PWA · Geolocation · Service Worker",
+    tags: "PWA · Geolocalización · GPS",
     year: "2025",
     status: "live" as const,
     href: "https://veelrun.onrender.com/",
-    desc: "GPS running tracker built as a PWA in a single session with Claude. Service Worker, Geolocation API, live compass bearing calculations, pace and split timing — from zero to deployed on Render in a few hours.",
+    desc: "Aplicación web progresiva para correr con GPS, registro de ritmo y distancia, y brújula de regreso al punto de inicio.",
     image: "/images/ai-apps/veelrun/cover.jpg",
   },
   {
     n: "04",
     title: "CORTÉS",
-    tags: "Python · FFmpeg · YouTube API · Automation",
+    tags: "Python · FFmpeg · YouTube API · Automatización",
     year: "2026",
     status: "live" as const,
     href: "#",
-    desc: "Fully automated YouTube channel for classical and ambient music. Python + FFmpeg renders 4K video daily: thumbnail intro (5s), background visuals, waveform visualiser and subscription overlay. Uploads automatically via YouTube Data API v3 on Windows Task Scheduler — fully unattended.",
+    desc: "Canal automatizado de música clásica y ambiental. Genera vídeos, visualizaciones y publicaciones programadas sin intervención manual.",
     image: undefined as string | undefined,
   },
   {
@@ -57,27 +56,27 @@ const APPS = [
     year: "2026",
     status: "live" as const,
     href: "#",
-    desc: "6-phase pipeline producing macroeconomics YouTube content twice a week. Claude writes ~2500-word scripts in Spanish (hook, context, historical parallel, mechanics, conclusion). OpenAI TTS (onyx voice) + DALL·E 3 for visuals. Exa for research. Fully automated from topic discovery to upload.",
+    desc: "Flujo de trabajo que investiga temas de economía y prepara guiones, narración e imágenes para una publicación periódica en YouTube.",
     image: undefined as string | undefined,
   },
   {
     n: "06",
-    title: "Telegram Bot",
+    title: "Bot de Telegram",
     tags: "Python · Polymarket · SQLite · Claude API",
     year: "2025",
     status: "live" as const,
     href: "#",
-    desc: "Polymarket analysis bot with paper trading simulation. Monitors prediction markets, analyses positions and tracks simulated trades in SQLite. Claude interprets market signals and writes trade commentary.",
+    desc: "Bot experimental que analiza mercados de predicción y registra operaciones simuladas para observar sus señales y resultados.",
     image: undefined as string | undefined,
   },
 ];
 
 function StatusBadge({ status }: { status: "live" | "wip" | "soon" }) {
   if (status === "soon") return null;
-  const map = { live: { label: "Live", color: "var(--accent)" }, wip: { label: "WIP", color: "var(--ink-dim)" } };
+  const map = { live: { label: "En línea", color: "var(--accent)" }, wip: { label: "En curso", color: "var(--ink-dim)" } };
   const { label, color } = map[status];
   return (
-    <span style={{ fontFamily: "var(--ff-mono)", fontSize: 10, letterSpacing: ".08em", textTransform: "uppercase" as const, color, border: `1px solid ${color}`, padding: "2px 8px", borderRadius: 999 }}>
+    <span style={{ fontFamily: "var(--ff-inter)", fontSize: 10, letterSpacing: "-.06em", textTransform: "uppercase" as const, color, border: `1px solid ${color}`, padding: "2px 8px", borderRadius: 999 }}>
       {label}
     </span>
   );
@@ -171,25 +170,23 @@ function AppThumb({ app, index }: { app: typeof APPS[0]; index: number }) {
 export default function AIApps() {
   return (
     <>
-      <TopBar />
-
-      <section className="sec" id="ai-apps" style={{ paddingTop: 140 }}>
+      <section className="sec" id="ai-apps" style={{ paddingTop: 80 }}>
         <div className="sec-head">
-          <span className="num">↗ / AI Apps</span>
+          <span className="num">↗ / Experimentos digitales</span>
           <h1 className="name">
-            Built with<br />
+            Hechos con<br />
             <span style={{ fontFamily: "var(--ff-serif)", fontStyle: "italic", fontWeight: 400, color: "var(--accent)" }}>
-              AI.
+              IA.
             </span>
           </h1>
           <span className="meta">
-            Pipelines, tools and<br />
-            shipped products.
+            Ideas, herramientas y<br />
+            proyectos publicados.
           </span>
         </div>
 
         <div style={{ padding: "0 var(--gutter)", marginBottom: 48, fontFamily: "var(--ff-sans)", fontSize: 15, color: "var(--ink-dim)", maxWidth: "60ch", lineHeight: 1.6 }}>
-          Apps and tools where AI played an active role — as coding partner, architecture critic, or core feature. Not prompt demos: real products built to solve a real problem.
+          Proyectos donde la inteligencia artificial formó parte del proceso: desde herramientas digitales hasta flujos de trabajo automatizados. Experimentos funcionales, pensados para resolver necesidades concretas.
         </div>
 
         <div className="work-wrap">
@@ -219,12 +216,12 @@ export default function AIApps() {
         </div>
       </section>
 
-      <div style={{ padding: "48px var(--gutter)", borderTop: "1px solid var(--rule)", display: "flex", alignItems: "center", justifyContent: "space-between", fontFamily: "var(--ff-mono)", fontSize: 11, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--ink-dim)" }}>
+      <div style={{ padding: "48px var(--gutter)", borderTop: "1px solid var(--rule)", display: "flex", alignItems: "center", justifyContent: "space-between", fontFamily: "var(--ff-inter)", fontSize: 11, letterSpacing: "-.06em", textTransform: "uppercase", color: "var(--ink-dim)" }}>
         <Link href="/" style={{ display: "flex", alignItems: "center", gap: 10 }}>
           <span style={{ fontSize: 16, lineHeight: 1 }}>←</span>
-          Back to portfolio
+          Volver a los proyectos
         </Link>
-        <span>Pau Vidal © MMXXVI</span>
+        <span>Anvie Studio © MMXXVI</span>
       </div>
     </>
   );

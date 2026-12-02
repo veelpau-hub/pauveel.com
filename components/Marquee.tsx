@@ -1,14 +1,14 @@
 const WORDS = [
-  "Identity",
-  "Product",
+  "Estrategia",
+  "Identidad",
+  "Nombre de marca",
+  "Diseño web",
+  "Dirección de arte",
   "Editorial",
-  "Web",
-  "Brand",
-  "Motion",
-  "Code",
-  "Direction",
-  "System",
-  "Type",
+  "Packaging",
+  "Tipografía",
+  "Sistema visual",
+  "Marca",
 ];
 
 function Track() {

@@ -10,20 +10,17 @@ export default function Contact() {
   return (
     <>
       <section className="contact" id="contact">
-        <p className="pre">— Let&rsquo;s make something —</p>
-
         <h2>
-          <span className="it">magnan</span>
-          imous
+          <span className="it">hablemos</span>
           <span className="acc">.</span>
         </h2>
 
         <a
           className="email"
           href="mailto:veelpau@gmail.com"
-          aria-label="Send an email to veelpau@gmail.com"
+          aria-label="Escribe a veelpau@gmail.com"
         >
-          veelpau@gmail.com
+          veelpau@gmail.com · Cuéntanos tu proyecto
           <span className="arr">↗</span>
         </a>
 
@@ -32,7 +29,7 @@ export default function Contact() {
             <a
               key={label}
               href={href}
-              aria-label={`${label} profile`}
+              aria-label={`Perfil de ${label}`}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -44,19 +41,19 @@ export default function Contact() {
 
       <footer className="colophon" id="colophon">
         <div>
-          Pau Vidal © MMXXVI
+          Anvie Studio © MMXXVI
           <br />
-          All rights reserved
+          Todos los derechos reservados
         </div>
         <div className="col-center">
-          Set in Bricolage Grotesque,
+          Tipografías: Bricolage Grotesque,
           <br />
-          Instrument Serif &amp; JetBrains Mono
+          Instrument Serif, Breathe e Inter
         </div>
         <div className="col-right">
-          Coded by hand
+          Diseñado y desarrollado
           <br />
-          in Barcelona
+          en Lleida
         </div>
       </footer>
     </>

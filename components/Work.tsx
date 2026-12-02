@@ -283,16 +283,16 @@ export default function Work() {
   return (
     <section className="sec" id="work">
       <div className="sec-head">
-        <span className="num">02 / Selected Work</span>
+        <span className="num">02 / Proyectos</span>
         <h2 className="name">
-          Selected
+          Algunos
           <br />
-          Work<span style={{ color: "var(--accent)" }}>.</span>
+          proyectos<span style={{ color: "var(--accent)" }}>.</span>
         </h2>
         <span className="meta">
-          Built end to end, shipped.
+          Ideas que ya están en el mundo.
           <br />
-          {PROJECTS.length} projects · 2022—2026
+          {PROJECTS.length} proyectos · 2022—2026
         </span>
       </div>
       <div className="work-wrap">
