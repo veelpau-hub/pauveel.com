@@ -6,9 +6,9 @@ import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } fr
 
 const DEFAULT_POSITIONS = {
   desktop: [
-    { label: "MARCAS CON", x: 5.5, y: 0 },
-    { label: "CARÁCTER", x: 3.6, y: 29 },
-    { label: "Y SENTIDO", x: 7.3, y: 67.5 },
+    { label: "MARCAS CON", x: 1.9, y: -20 },
+    { label: "CARÁCTER", x: 4.5, y: -0.7 },
+    { label: "Y SENTIDO", x: 37.2, y: 26.3 },
   ],
   mobile: [
     { label: "MARCAS CON", x: 5.5, y: 0 },
@@ -16,7 +16,7 @@ const DEFAULT_POSITIONS = {
     { label: "Y SENTIDO", x: 12.9, y: 31.5 },
   ],
 };
-const STORAGE_KEY = "anvie-hero-text-positions-v2";
+const STORAGE_KEY = "anvie-hero-text-positions-v3";
 const IS_DEVELOPMENT = process.env.NODE_ENV === "development";
 
 type Mode = "desktop" | "mobile";
